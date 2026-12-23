@@ -1,9 +1,10 @@
-![1760450064396](https://github.com/user-attachments/assets/ca048e53-33c1-4223-904c-30e2c1fb92cd)
+<img width="1400" height="349" alt="Ntwali Rwilima Eloi Miguel (1)" src="https://github.com/user-attachments/assets/0bf4cc0c-fe5e-4d3c-a2b9-2d14d862e64c" />
 
-# Hi I'm Miguel,<br> Full-stack developer.<br>
+
+# Hi I'm Miguel,<br> Full-stack developer and a cybersecurity guy.<br>
 
 # 💫 About Me:
-🔭 I’m currently building and exploring computer vision, media pipe, cybersecurity...<br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for your support by leaving a star on my projects<br>🌱 I’m currently learning AI tools<br>💬 Ask me about my hobbies and some projects as well<br>⚡ Fun fact I draw, play basketball
+🔭 I’m currently building and exploring computer vision, media pipe, cybersecurity(especially on the defensive side)...<br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for your support by leaving a star on my projects<br>🌱 I’m currently learning AI tools<br>💬 Ask me about my hobbies and some projects as well<br>⚡ Fun fact I draw, play basketball
 
 
 ## 🌐 Socials:
