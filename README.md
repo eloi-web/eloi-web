@@ -3,7 +3,7 @@
 # Hi I'm Miguel,<br> Full-stack developer.<br>
 
 # 💫 About Me:
-🔭 I’m currently building and exploring computer vision, media pipe,...<br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for your support by leavign a star on my projects<br>🌱 I’m currently learning AI tools<br>💬 Ask me about my hobbies and some projects as well<br>⚡ Fun fact I draw, play basketball
+🔭 I’m currently building and exploring computer vision, media pipe, cybersecurity...<br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for your support by leaving a star on my projects<br>🌱 I’m currently learning AI tools<br>💬 Ask me about my hobbies and some projects as well<br>⚡ Fun fact I draw, play basketball
 
 
 ## 🌐 Socials:
